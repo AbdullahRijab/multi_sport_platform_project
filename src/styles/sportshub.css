@@ -1,0 +1,42 @@
+.sports-hub-container {
+    padding: 40px;
+    font-family: Arial, sans-serif;
+}
+
+.sports-hub-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.sports-hub-header h1 {
+    font-size: 2.4rem;
+    margin-bottom: 10px;
+}
+
+.sports-hub-header p {
+    color: #555;
+    font-size: 1.1rem;
+}
+
+.sports-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+    padding: 0 20px;
+}
+
+.sports-grid-card {
+    background: #f2f2f2;
+    border-radius: 10px;
+    text-align: center;
+    padding: 30px 0;
+    font-size: 1.4rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.25s ease;
+}
+
+.sports-grid-card:hover {
+    background: #e6e6e6;
+    transform: translateY(-5px);
+}
